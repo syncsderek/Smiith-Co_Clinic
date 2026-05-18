@@ -1,0 +1,6 @@
+{
+  "name": "Be Healthy Nagpur",
+  "description": "Advanced Healthcare in the Heart of Nagpur. Specialized medical care and surgical excellence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
